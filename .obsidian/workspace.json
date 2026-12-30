@@ -15,7 +15,10 @@
               "state": {
                 "file": "工作/项目/徐烟二期/批次管理/全景追溯/通过制丝批次号查询对应的烟包号.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "通过制丝批次号查询对应的烟包号"
